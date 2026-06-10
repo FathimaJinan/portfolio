@@ -174,7 +174,7 @@ document.addEventListener('DOMContentLoaded', () => {
             boxShadow: 'var(--card-shadow)',
             zIndex: '2000',
             display: 'flex',
-            align-items: 'center',
+            alignItems: 'center',
             gap: '0.5rem',
             fontWeight: '600',
             fontSize: '0.9rem',
